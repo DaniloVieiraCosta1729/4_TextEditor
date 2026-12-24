@@ -1,0 +1,8 @@
+# Design of the notes
+
+Notes are HTML files without header and body; it only use a subset of the elements in HTML to structure the content of the note and it has div or canvas for some content that the note may have.
+Example of "special" div are `div#equation_000i` which will receive the latex text corresponding to the current equation from a database during loading or by the user during use. 
+Each equation will have a JS object with the data that will be saved in the database and, when the userr save the note, none of the actual content of special divs should be save, that is, the only thing that will be save is the empty div with the correct ID (the ID is not, necessarilly, the same of the HTML element, but insted, determined by a field of its relative variable, that's because, a equation may appear out of order so, the ID in the html is something static and created at the start of the session, but the real ID is decided by the JS object)
+
+The relation of the database with these equations: I change my mind a bit, and now the database will only localize the files to the application (or to the handle that is leading with the request), and all the equations will be in the correct order in a .txt or .bin or maybe .equation, and a parser should transform this file in to an array of JSONs to be sent to the client. , since nobody will write enough equations to justify a compressor.
+Something that may be intersting to make is a compressor for this .equation file to increase the pratice, though it is, obviously, unecessary and probably bad for the product itself, since nobody will write enough equations to justify a compressor.

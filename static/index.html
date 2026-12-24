@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>MonkeyWrite</title>
+</head>
+<body>
+    <nav class="bar-nav">
+        <button id="button-menu">Menu</button>
+        <div class="bar-tools">
+            <button>Ferramentas</button>
+        </div>
+        <button id="button-save">Save</button>
+    </nav>
+
+    <div id="hub-notes">
+        <div class="nav-hub-notes"></div>
+    </div>
+
+    <aside>
+        <!--barra lateral com um explorador de arquivos ou talvez outras coisas, como opções. Eu posso tentar criar uma API para facilitar a inclusão de extensões/plugins etc.-->
+    </aside>
+
+    <main>
+        <div class="container-major-subject">
+            <!--icone de criação do caderno seguido dos cadernos. Vou pequisar e experimentar formas de manipular o tamanho dos ícones nesse slot e ver como ele se comporta-->
+            <p>Só testando o servidor...</p>
+        </div>
+        <div class="container-notes">
+            <!--mesma coisa do major, mas para cadernos. Eu posso, talvez, deixar os cadernos e outros metadados em uma pasta em static e salvar os endereços com sqlite e depois só recuperar quando esse container for carregar e manter ele no cache.-->
+        </div>
+    </main>
+
+    <div class="field-cli">
+        <!--campo para digitar em 'normal mode' e executar ações simples pela VM-->
+    </div>
+
+</body>
+
+<script src="scripts.js"></script>
+
+</html>
